@@ -1,0 +1,10 @@
+.posts {
+    padding: 40px;
+}
+  
+.posts__container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+  
